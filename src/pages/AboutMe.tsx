@@ -11,16 +11,15 @@ const AboutMe: React.FC = () => {
                 </Typography>
                 <Stack spacing={2} sx={{ maxWidth: "68ch" }}>
                     <Typography variant="body1" color="text.secondary">
-                        The domains have changed more than the work has: financial operations and public safety
-                        dispatch at AT&amp;T, then live services for mobile games at N3TWORK. Nearly a decade of
-                        it comes down to the same two questions &mdash; can the system take real traffic without
-                        falling over, and can it run for less than it did last year. The answers tend to be
-                        unglamorous: better queueing, fewer round trips, tests that fail when something is
-                        actually broken.
+                        The domains have changed more than the work has: financial operations and public safety at
+                        AT&amp;T, then live services for mobile games at N3TWORK. Nearly a decade of it comes down
+                        to the same two questions &mdash; can the system take real traffic without falling over,
+                        and can it run for less than it did last year. The answers tend to be unglamorous: better
+                        queueing, fewer round trips, tests that fail when something is actually broken.
                     </Typography>
                     <Typography variant="body1" color="text.secondary">
                         Dual degrees in Computer Science and Information Technology, with minors in Math and
-                        Business. Certified in MongoDB Development and SAFe Agile.
+                        Business. Earned the MongoDB Developer and SAFe 4 Agilist certifications.
                     </Typography>
                 </Stack>
             </Grid>
