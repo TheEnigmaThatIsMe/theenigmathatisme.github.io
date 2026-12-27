@@ -25,7 +25,6 @@ export type Highlight = {
 export const highlights: Highlight[] = [
     {
         title: "Legendary Heroes Unchained",
-        url: "https://www.legendaryheroesunchained.com/home",
         company: "N3TWORK Studios",
         location: "Remote",
         role: "Senior Software Engineer",
@@ -44,7 +43,6 @@ export const highlights: Highlight[] = [
     },
     {
         title: "Triumph: Go Infinite",
-        url: "https://www.n3twork.com/triumph/",
         company: "N3TWORK Studios",
         location: "Remote",
         role: "Senior Software Engineer",
