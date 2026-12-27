@@ -3,7 +3,7 @@
 export const profile = {
     name: "George Gilmartin",
     title: "Senior Software Engineer",
-    lead: "Backend and full-stack engineer working in Java, Spring, Go, and TypeScript, mostly on event-driven systems and the APIs in front of them.",
+    lead: "Backend and full-stack engineer working in Java, Spring, Python, and TypeScript, mostly on event-driven systems and the APIs in front of them.",
     email: "ggilmartin1123@gmail.com",
     linkedInUrl: "https://www.linkedin.com/in/ggilmartin",
     gitHubUrl: "https://github.com/TheEnigmaThatIsMe",
